@@ -14,13 +14,9 @@ Packages, a terminal workspace and extensions, across the agents you use.
 
 </div>
 
-- **[Packages](https://uze.sh/docs/plugins).** Install a plugin once, and
-  Claude Code, Codex, OpenCode and Antigravity each receive it in their own
-  format, beside one `AGENTS.md` they all read.
-- **[Workspace](https://uze.sh/docs/workspace).** Run your agents side by side
-  in one terminal, each in a git worktree of its own if you want.
-- **[Extensions](https://uze.sh/docs/workspace/extensions).** Put what you need
-  beside your agents: specs, diagrams, code, reviews, or one you write.
+- **[Packages](https://uze.sh/docs/plugins).** Install a plugin once, and every agent gets it in its own format.
+- **[Workspace](https://uze.sh/docs/workspace).** Run your agents side by side in one terminal.
+- **[Extensions](https://uze.sh/docs/workspace/extensions).** Add specs, diagrams, code and reviews beside them.
 
 It is not an agent itself: no model, no API key, and your agents keep their own
 logins.
