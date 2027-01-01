@@ -1,6 +1,6 @@
 <div align="center">
 
-# uze
+# 📦 uze
 
 **The toolchain for coding agents.**
 
